@@ -1,0 +1,8 @@
+[
+  {"craft": "crochet", "name": "single crochet", "abbreviations": ["sc"], "uk_name": "double crochet", "skill_level": "beginner", "typical_use": "firm fabric, amigurumi and bags", "instructions": "Insert hook, yarn over and pull up a loop; yarn over and pull through both loops."},
+  {"craft": "crochet", "name": "double crochet", "abbreviations": ["dc"], "uk_name": "treble crochet", "skill_level": "beginner", "typical_use": "shawls, garments and quicker fabric", "instructions": "Yarn over, insert hook and pull up a loop; yarn over, pull through two loops twice."},
+  {"craft": "crochet", "name": "half double crochet", "abbreviations": ["hdc"], "uk_name": "half treble crochet", "skill_level": "beginner", "typical_use": "blankets and balanced mid-weight fabric", "instructions": "Yarn over, insert hook and pull up a loop; yarn over and pull through all three loops."},
+  {"craft": "knitting", "name": "knit stitch", "abbreviations": ["k"], "uk_name": null, "skill_level": "beginner", "typical_use": "stockinette and ribbing", "instructions": "Insert the right needle knitwise, wrap yarn, draw through a new loop and slide off."},
+  {"craft": "knitting", "name": "purl stitch", "abbreviations": ["p"], "uk_name": null, "skill_level": "beginner", "typical_use": "stockinette and ribbing", "instructions": "Bring yarn forward, insert the right needle purlwise, wrap yarn, draw through and slide off."},
+  {"craft": "knitting", "name": "garter stitch", "abbreviations": ["garter"], "uk_name": null, "skill_level": "beginner", "typical_use": "reversible scarves, blankets and borders", "instructions": "Work knit stitches on every row when knitting flat."}
+]
